@@ -1,1 +1,12 @@
-* @ryanrishi @xinghaohuang91 @ryanrouleau
+# CODEOWNERS
+#
+# This repo has protection level "strict" (org custom property "protection").
+# The strict ruleset requires a code owner to approve every pull request into
+# the default branch, so a member of @Clear-Ideas/leads must approve.
+#
+# The last matching pattern wins. "*" also covers this file, so changing
+# code owners needs a lead's approval too.
+#
+# More info: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+* @Clear-Ideas/leads
